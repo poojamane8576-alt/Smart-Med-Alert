@@ -7,7 +7,7 @@ DELD Mini Project – Smart Medicine Reminder System
 - Jay 
 - Shivang 
 - Mugdha
-- 
+  
 Working Simulation
 
 Click below to access our actual working circuit:
