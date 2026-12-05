@@ -1,12 +1,6 @@
 SMART MED ALERT
 
 DELD Mini Project – Smart Medicine Reminder System
-
-## Project Team
-- Pooja 
-- Jay 
-- Shivang 
-- Mugdha
   
 Working Simulation
 
