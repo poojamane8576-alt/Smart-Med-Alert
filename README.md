@@ -2,6 +2,12 @@ SMART MED ALERT
 
 DELD Mini Project – Smart Medicine Reminder System
 
+## Project Team
+- Pooja 
+- Jay 
+- Shivang 
+- Mugdha
+- 
 Working Simulation
 
 Click below to access our actual working circuit:
